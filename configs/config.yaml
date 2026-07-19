@@ -1,0 +1,44 @@
+stft:
+  nperseg: 256
+  noverlap: 224
+
+# Data trimming settings
+delay:
+  startup_us: 50000
+  apply_to_radar: true
+
+# mocap sampling rates by raw data version
+mocap_fps_by_version:
+  v2: 250
+  v3: 240
+
+# mocap2radar data
+datasets:
+  test_v2:
+    path_version: "v2"
+    file_list: ["DiagonalWalk1", "DiagonalWalk1_fast", "DiagonalWalk2", "DiagonalWalk2_fast"]
+    loader_params:
+      stop_read: "RadarProp823"
+      radar_skiprows: 1
+      num_markers: 53
+  train_v3:
+    path_version: "v3"
+    file_list: ["DiagonalLong1", "DiagonalLong1Fast", "DiagonalLong2", "DiagonalLong2Fast", "DiagonalLong3", "DiagonalLong3Fast"]
+    loader_params:
+      stop_read: "Radar9_20"
+      radar_skiprows: 0
+      num_markers: 53
+  val_v3:
+    path_version: "v3"
+    file_list: ["DiagonalLong4", "DiagonalLong4Fast"]
+    loader_params:
+      stop_read: "Radar9_20"
+      radar_skiprows: 0
+      num_markers: 53
+  random_v3:
+    path_version: "v3"
+    file_list: ["RandomWalk", "RandomWalk2"]
+    loader_params:
+      stop_read: "Radar9_20"
+      radar_skiprows: 0
+      num_markers: 53

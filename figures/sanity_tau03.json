@@ -1,0 +1,37 @@
+{
+  "M_0_mag": 0.9665566105555258,
+  "Delta_suf": 0.6367384796136034,
+  "Delta_rand_suf_mean": 1.6554825348636204,
+  "Delta_rand_suf_std": 0.13499683772034543,
+  "Delta_rand_suf_per_seed": [
+    1.6032722480596444,
+    1.4499387228629748,
+    1.7601507598170714,
+    1.6807939757307824,
+    1.7832569678476289
+  ],
+  "n_windows": 50,
+  "n_seeds": 5,
+  "C": [
+    "mlp_t",
+    "h_t_6",
+    "h_t_7"
+  ],
+  "paper_values": {
+    "M_0_mag": 0.9878,
+    "C_tau_03": [
+      "mlp_t",
+      "h_t_6",
+      "h_t_7"
+    ],
+    "Delta_suf": 0.4896,
+    "Delta_rand_suf_mean": 1.8223,
+    "Delta_rand_suf_std": 0.036
+  },
+  "verdict": {
+    "M_0": true,
+    "Delta_suf": true,
+    "Delta_rand_suf_mean": true,
+    "overall": true
+  }
+}

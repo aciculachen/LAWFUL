@@ -1,0 +1,18 @@
+# Stage-2 only. Stage-1 (figure-only) does not need anything in this file.
+#
+# IMPORTANT — torch install:
+# The default `pip install torch` may install a wheel built against a CUDA
+# version that does not match your NVIDIA driver. If, after running this
+# requirements file, `python -c "import torch; print(torch.cuda.is_available())"`
+# prints False on a machine with a GPU, reinstall torch with the matching
+# CUDA wheel index, e.g.
+#     pip install torch --index-url https://download.pytorch.org/whl/cu128
+# (substitute cu128 / cu124 / cu121 / cu118 / cpu as appropriate).
+# See https://pytorch.org/get-started/locally/ for the current matrix.
+
+numpy>=1.24,<3
+scipy>=1.10,<2
+pyyaml>=6
+tqdm>=4
+scikit-learn>=1.3,<2
+torch>=2.1,<3

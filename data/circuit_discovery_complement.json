@@ -1,0 +1,239 @@
+{
+  "complements": [
+    {
+      "family": "mag",
+      "tau": 0.3,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_4",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "mlp_s",
+        "h_t_0",
+        "h_t_1",
+        "h_t_2",
+        "h_t_3",
+        "h_t_4",
+        "h_t_5"
+      ],
+      "size_C": 3,
+      "size_complement": 15,
+      "M_0": 0.9877594083703646,
+      "M_complement": -0.9055898941339711,
+      "Delta_complement": 1.8933493025043355,
+      "M_suf_primary": 0.4981985003149807
+    },
+    {
+      "family": "mag",
+      "tau": 0.4,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_4",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "mlp_s",
+        "h_t_0",
+        "h_t_1",
+        "h_t_2",
+        "h_t_3",
+        "h_t_4",
+        "h_t_5"
+      ],
+      "size_C": 3,
+      "size_complement": 15,
+      "M_0": 0.9877594083703646,
+      "M_complement": -0.9055898941339711,
+      "Delta_complement": 1.8933493025043355,
+      "M_suf_primary": 0.4981985003149807
+    },
+    {
+      "family": "mag",
+      "tau": 0.5,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_4",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "mlp_s",
+        "h_t_0",
+        "h_t_1",
+        "h_t_2",
+        "h_t_3",
+        "h_t_4",
+        "h_t_5"
+      ],
+      "size_C": 3,
+      "size_complement": 15,
+      "M_0": 0.9877594083703646,
+      "M_complement": -0.9055898941339711,
+      "Delta_complement": 1.8933493025043355,
+      "M_suf_primary": 0.4981985003149807
+    },
+    {
+      "family": "mag",
+      "tau": 0.6,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7",
+        "h_t_1"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_4",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "mlp_s",
+        "h_t_0",
+        "h_t_2",
+        "h_t_3",
+        "h_t_4",
+        "h_t_5"
+      ],
+      "size_C": 4,
+      "size_complement": 14,
+      "M_0": 0.9877594083703646,
+      "M_complement": -1.442487462705151,
+      "Delta_complement": 2.4302468710755156,
+      "M_suf_primary": 0.6418805451651804
+    },
+    {
+      "family": "mag",
+      "tau": 0.7,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7",
+        "h_t_1",
+        "mlp_s"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_4",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "h_t_0",
+        "h_t_2",
+        "h_t_3",
+        "h_t_4",
+        "h_t_5"
+      ],
+      "size_C": 5,
+      "size_complement": 13,
+      "M_0": 0.9877594083703646,
+      "M_complement": -2.096749526530871,
+      "Delta_complement": 3.0845089349012356,
+      "M_suf_primary": 0.746454814707296
+    },
+    {
+      "family": "mag",
+      "tau": 0.8,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7",
+        "h_t_1",
+        "mlp_s",
+        "h_t_4"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_4",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "h_t_0",
+        "h_t_2",
+        "h_t_3",
+        "h_t_5"
+      ],
+      "size_C": 6,
+      "size_complement": 12,
+      "M_0": 0.9877594083703646,
+      "M_complement": -2.199359383535908,
+      "Delta_complement": 3.187118791906273,
+      "M_suf_primary": 0.803667490986606
+    },
+    {
+      "family": "mag",
+      "tau": 0.9,
+      "kind": "complement",
+      "C": [
+        "mlp_t",
+        "h_t_6",
+        "h_t_7",
+        "h_t_1",
+        "mlp_s",
+        "h_t_4",
+        "h_t_2",
+        "h_t_0",
+        "h_s_4"
+      ],
+      "V_minus_C": [
+        "h_s_0",
+        "h_s_1",
+        "h_s_2",
+        "h_s_3",
+        "h_s_5",
+        "h_s_6",
+        "h_s_7",
+        "h_t_3",
+        "h_t_5"
+      ],
+      "size_C": 9,
+      "size_complement": 9,
+      "M_0": 0.9877594083703646,
+      "M_complement": -2.5147415687900208,
+      "Delta_complement": 3.5025009771603854,
+      "M_suf_primary": 0.8955971481772265
+    }
+  ],
+  "M_0": {
+    "mag": 0.9877594083703646
+  },
+  "source_results": "<repo_root>/outputs/cpt/results/circuit_discovery_full/results.json"
+}
